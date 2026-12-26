@@ -1,12 +1,13 @@
 {
-  "extends": "@marais/tsconfig",
-  "compilerOptions": {
-    "baseUrl": ".",
-    "types": ["@types/node", "@cloudflare/workers-types"],
-    "paths": {
-      "swrr": ["src/index.d.ts"]
-    }
-  },
-  "include": ["src", "test"],
-  "exclude": ["node_modules"]
+	"extends": "@marais/tsconfig",
+	"compilerOptions": {
+		"allowJs": false,
+		"checkJs": false,
+		"declaration": true,
+		"isolatedDeclarations": true,
+		"allowImportingTsExtensions": true,
+		"erasableSyntaxOnly": true,
+		"types": ["node", "@cloudflare/workers-types"]
+	},
+	"include": ["lib/**/*.ts", "tsdown.config.ts"]
 }

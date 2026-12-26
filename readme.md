@@ -14,11 +14,11 @@
 <a href="https://licenses.dev/npm/swrr">
   <img src="https://licenses.dev/b/npm/swrr?style=dark" alt="licenses" />
 </a>
-<a href="https://unpkg.com/swrr/index.mjs">
-  <img src="https://img.badgesize.io/https://unpkg.com/swrr/index.mjs?compression=gzip&label=gzip&color=black" alt="gzip size" />
+<a href="https://unpkg.com/swrr/index.js">
+  <img src="https://img.badgesize.io/https://unpkg.com/swrr/index.js?compression=gzip&label=gzip&color=black" alt="gzip size" />
 </a>
-<a href="https://unpkg.com/swrr/index.mjs">
-  <img src="https://img.badgesize.io/https://unpkg.com/swrr/index.mjs?compression=brotli&label=brotli&color=black" alt="brotli size" />
+<a href="https://unpkg.com/swrr/index.js">
+  <img src="https://img.badgesize.io/https://unpkg.com/swrr/index.js?compression=brotli&label=brotli&color=black" alt="brotli size" />
 </a>
 
 <br>
@@ -38,6 +38,12 @@ This is free to use software, but if you do like it, consider supporting me ❤�
 > **Caveat** ~ Currently cache backplane is assumed to be
 > [Cloudflare Workers KV](https://developers.cloudflare.com/workers/runtime-apis/kv). Before we hit 1.0 release, we will
 > aim to support a generic and abstract backplane for the likes of Redis, Memcached, or other layers.
+
+## ⚙️ Install
+
+```sh
+npm add swrr
+```
 
 ## 🚀 Usage
 

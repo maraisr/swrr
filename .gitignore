@@ -1,18 +1,7 @@
-node_modules
 .DS_Store
-*-lock.json
-*.lock
-*.log
-
-/coverage
-/.nyc_output
-
-# Editors
-*.iml
-/.idea
-/.vscode
-
-# Code
+node_modules
+/.publish
 /index.js
-/index.mjs
+/index.cjs
 /index.d.ts
+/index.d.cts
